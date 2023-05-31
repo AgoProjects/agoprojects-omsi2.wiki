@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="702.5" height="156.25" src="https://github.com/AgoProjects/agoprojects-omsi2/assets/134213319/2dfa6aaa-2e5b-4219-8d45-63cbd388b221">
+  <img width="100%" height="100%" src="https://github.com/AgoProjects/agoprojects-omsi2/assets/134213319/2dfa6aaa-2e5b-4219-8d45-63cbd388b221">
 </p>
 
 Sur ce wiki, vous trouverez toutes les informations nécessaires pour le bon fonctionnement du mod.
