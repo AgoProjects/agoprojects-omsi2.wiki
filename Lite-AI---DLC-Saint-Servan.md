@@ -45,7 +45,7 @@ Si vous voulez les mettre dans les autres maps, voici les .bus :
 # 4. Les repaints
 Remarque, les repaints avec le "template de base" ne sont pas compatibles avec ce mod. Afin que les repaints soient compatibles avec ce mod, il faut que la transparence des vitres soit d'une certaine valeur afin que les vitres soient opaques.
 
-Par ailleurs les repaints pour les versions AI des Citelis sont dans le dossier `C:\Program Files (x86)\Steam\steamapps\common\OMSI 2\maps\Saint-Servan\Lite_AI` et le dossier pour le Mercedes-Benz Citaro C2G NGT `C:\Program Files (x86)\Steam\steamapps\common\OMSI 2\maps\Saint-Servan\Lite_AI`.
+Par ailleurs les repaints pour les versions AI des Citelis sont dans le dossier `C:\Program Files (x86)\Steam\steamapps\common\OMSI 2\maps\Saint-Servan\Lite_AI` 
 
 ⚠ N'oubliez pas de copier coller le .cti dans le dossier AI pour les repaints, il ne vous reste plus qu'à modifier le repaint.
 
