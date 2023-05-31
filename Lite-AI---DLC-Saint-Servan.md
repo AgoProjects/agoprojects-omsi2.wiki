@@ -16,7 +16,7 @@ Sur ce wiki, vous trouverez toutes les informations nécessaires pour le bon fon
 - [6. Changelog](#6-changelog)
 
 # 1. Introduction
-Ce mod vous permettra d'avoir des versions alléger des bus AI présents sur le DLC Saint-Servan. De plus, si vous avez une question, des bugs (c'est sûr) envoyez une issue ici : [Ouvrir une issue](https://github.com/AgoProjects/agoprojects-omsi2/issues/new/choose)
+Ce mod vous permettra d'avoir des versions alléger des bus AI présents sur le DLC Saint-Servan. De plus, si vous avez une question, des bugs (c'est sûr) envoyez une issue ici : [Ouvrir un problème](https://github.com/AgoProjects/agoprojects-omsi2/issues/new/choose)
 
 Ce mod est soumis au copyright CC BY NC ND 4.0.
 
