@@ -36,18 +36,18 @@ Ce mod contient :
 ⚠ L'archive ajoute uniquement de nouveaux fichiers, il ne remplace en aucun cas les fichiers de base.
 
 # 3. Mise en place des AI
-Afin d'avoir les AI présents sur la map Saint-Servan rendez-vous dans le dossier `C:\Program Files (x86)\Steam\steamapps\common\OMSI 2\maps\Saint-Servan\Lite_AI` puis copier coller l'ailist présent dans le dossier principal tout en écrasant le fichier déjà présent ; dans ce même dossier l'ailist original est présent.
+Afin d'avoir les AI présents sur la map Saint-Servan rendez-vous dans le dossier `C:\Program Files (x86)\Steam\steamapps\common\OMSI 2\maps\St-Servan\Lite_AI` puis copier coller l'ailist présent dans le dossier principal tout en écrasant le fichier déjà présent ; dans ce même dossier l'ailist original est présent.
 
 Si vous voulez les mettre dans les autres maps, voici les .bus :
-- Citelis_12_E5_AP.bus
-- Citelis_main_18_AP.bus
+- Citelis_12_E5_AI_AP.bus
+- Citelis_18_main_AI_AP.bus
 
 # 4. Les repaints
 Remarque, les repaints avec le "template de base" ne sont pas compatibles avec ce mod. Afin que les repaints soient compatibles avec ce mod, il faut que la transparence des vitres soit d'une certaine valeur afin que les vitres soient opaques.
 
-Par ailleurs les repaints pour les versions AI des Citelis sont dans le dossier `C:\Program Files (x86)\Steam\steamapps\common\OMSI 2\maps\Saint-Servan\Lite_AI` 
+Par ailleurs les repaints pour les versions AI des Citelis sont dans le dossier `C:\Program Files (x86)\Steam\steamapps\common\OMSI 2\Vehicles\PDO_Irisbus_Citelis\Texture` 
 
-⚠ N'oubliez pas de copier coller le .cti dans le dossier AI pour les repaints, il ne vous reste plus qu'à modifier le repaint.
+⚠ N'oubliez pas de copier coller le .cti dans le dossier AI pour les repaints, il ne vous reste plus qu'à modifier le repaint. De plus, laisser les girouettes avec la transparence de base.
 
 ### 4.1 Vitres - Template de base
 Dans le dossier texture, vous trouverez des templates pour les versions AI (ref. fichiers se terminant par "_AI").
