@@ -61,7 +61,7 @@ Dans le dossier texture, vous trouverez des templates pour les versions AI (ref.
 Si vous avez un repaint déjà fait, voici comment le rendre compatible.
 
 1. Ouvrez le repaint
-2. Faites un calque sous le template
+2. Faites un calque sous le repaint
 3. Ouvrez le template version AI (ref. les templates AI se terminent par "_AI")
 4. Copiez la couleur situé dans le carré rouge avec la pipette magique
 5. Mettez la couleur sur le calque
@@ -73,6 +73,6 @@ Merci à toutes les personnes suivantes :
 Merci Jihem pour l'autorisation
 
 # 6. Changelog
-DD/MM/2023 - 1.0 : Release
+04/06/2023 - 1.0 : Release
 
 > Ago'Projects - Mod lite AI pour le DLC Saint-Servan
