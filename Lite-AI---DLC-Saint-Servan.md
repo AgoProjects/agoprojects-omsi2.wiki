@@ -67,12 +67,11 @@ Si vous avez un repaint déjà fait, voici comment le rendre compatible.
 5. Mettez la couleur sur le calque
 
 # 5. Remerciement
-Merci à toutes les personnes suivantes :
 - Bêta test : KRcd
 
 Merci Jihem pour l'autorisation
 
 # 6. Changelog
-04/06/2023 - 1.0 : Release
+05/06/2023 - 1.0 : Release
 
 > Ago'Projects - Mod lite AI pour le DLC Saint-Servan
