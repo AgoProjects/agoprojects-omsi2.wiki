@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" height="100%" src="https://github.com/AgoProjects/agoprojects-omsi2/assets/134213319/2dfa6aaa-2e5b-4219-8d45-63cbd388b221">
+  <img width="80%" height="80%" src="https://github.com/AgoProjects/agoprojects-omsi2/assets/134213319/2dfa6aaa-2e5b-4219-8d45-63cbd388b221">
 </p>
 
 Sur ce wiki, vous trouverez toutes les informations nécessaires pour le bon fonctionnement du mod.
@@ -24,8 +24,10 @@ Ce mod contient :
 - Versions "lite" des AI
 - Une ailist de la map Saint-Servan avec les AI allégers
 
-`Images d'illustration`
-
+<p align="center">
+  <img width="50%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/assets/46968067/ae5b6129-aaad-4a7d-9d29-cc27744e963e">&nbsp;
+  <img width="50%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/assets/46968067/af4d4e7b-4ae0-46bb-bb1c-a9fb08478962">&nbsp;
+</p>
 
 # 2. Installation
 1. Rendez-vous sur ce lien [omsistuff.fr](https://omsistuff.fr)
@@ -66,7 +68,7 @@ Si vous avez un repaint déjà fait, voici comment le rendre compatible.
 
 # 5. Remerciement
 Merci à toutes les personnes suivantes :
-- Bêta test :
+- Bêta test : KRcd
 
 Merci Jihem pour l'autorisation
 
