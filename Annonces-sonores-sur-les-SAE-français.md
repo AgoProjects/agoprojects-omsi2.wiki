@@ -120,6 +120,8 @@ Ainsi, vous devez avoir 2 mêmes fichiers sonores, un qui finit par `_#target` e
     ```
 7. Sauvegardez le fichier
 
+Par ailleurs si dans le fichier .osc l'annonce est en `_#target` ou `_#ext` ne changez pas le nom cible.
+
 > i. Les extraits de code sont à titre d'exemple.
 
 # 4. Remerciement
