@@ -47,7 +47,7 @@ De plus, "Numéro de ligne" correspond au numéro de ligne à taper sur l'ibis. 
 Ainsi, vous devez avoir 2 mêmes fichiers sonores, un qui finit par `_#target` et un autre par `_#ext`.
 
 # 2. Installation - Businfo Saint-Servan
-1. Tout d'abord, munissez-vous du nom du dossier "Announcements" associé au fichier .hof, trouvable soit dans le dossier "Announcements", soit le nom du dossier "Announcements" dans le fichier .hof trouvable sur HOF Suite ou sous le chiffre dans le [global-strings]
+1. Tout d'abord, munissez-vous du nom du dossier "Announcements" associé au fichier .hof, trouvable soit dans le dossier qui se situe "Announcements", soit le nom du dossier "Announcements" dans le fichier .hof trouvable sur HOF Suite ou sous le chiffre dans le [global-strings]
 2. Rendez-vous dans le dossier script d'un des bus du DLC Saint-Servan
 3. Allez dans `..\Scripts\Businfo` et ouvrez le fichier `Businfo.osc`
 4. Faites `CTRL + F` et tapez `#target`
@@ -120,7 +120,7 @@ Ainsi, vous devez avoir 2 mêmes fichiers sonores, un qui finit par `_#target` e
     ```
 7. Sauvegardez le fichier
 
-Par ailleurs si dans le fichier .osc l'annonce est en `_#target` ou `_#ext` ne changez pas le nom cible.
+Par ailleurs si dans le fichier .osc le code est en `_#target` ou `_#ext` ne changez pas le code.
 
 > i. Les extraits de code sont à titre d'exemple.
 
