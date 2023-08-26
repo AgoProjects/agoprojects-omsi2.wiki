@@ -12,7 +12,7 @@ Sur ce wiki, vous trouverez toutes les informations nécessaires afin de rajoute
 
 # 1. Mise en place des annonces
 Avant de modifier les scripts afin d'avoir une annonce sonore lorsqu'on ouvre les portes, il faut rendre compatible les fichiers sonores.
-1. Tout d'abord aller dans le dossier où se trouvent les annonces vocales de la map `Announcements\..\..` ou Enregistrez une annonce dans le dossier "Announcements" de la map/.hof
+1. Tout d'abord aller dans le dossier où se trouvent les annonces vocales de la map `Announcements\..` ou Enregistrez une annonce dans le dossier "Announcements" de la map/.hof
 2. Renommez ou nommez le fichier sonore de cette manière `Numéro de ligne_Nom du terminus_#target` et faites une copie en remplaçant `_#target` en `_#ext`, `Numéro de ligne_Nom du terminus_#ext`
 
 ### Méthode 1
