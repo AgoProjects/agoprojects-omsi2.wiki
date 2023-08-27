@@ -62,7 +62,7 @@ Voici un tableau avec les codes girouettes disponible dans les .hof.
 # 4. Crédits
 - Girouettes : Creametis
 - Annonces vocales : Show
-- Bêta test : Creametis, Tkt, Klarky
+- Bêta test : Creametis, Tkt, Klarky, Mahamadou
 
 Avec l'aide d'Adel
 
