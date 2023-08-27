@@ -54,8 +54,8 @@ Voici un tableau avec les codes girouettes disponible dans les .hof.
 | :------------- | :---: | :---: | :---------: | :------- |
 | Sans Voyageurs |  n/a  |  n/a  |     001     |          |
 | En Pause       |  n/a  |  n/a  |     002     |          |
-| 78 Clémenceau  | 00780 |  01   |     781     |          |
-| 78 Saint-Paul  | 00780 |  02   |     782     |          |
+| 78 Clémenceau  | 07800 |  01   |     781     |          |
+| 78 Saint-Paul  | 07800 |  02   |     782     |          |
 | 79 Clémenceau  |  n/a  |  01   |     792     |          |
 | 79 Nation      |  n/a  |  n/a  |     791     |          |
 
