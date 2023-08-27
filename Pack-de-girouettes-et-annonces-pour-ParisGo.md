@@ -36,7 +36,7 @@ Ce mod contient les .hof suivant :
 Un aperçu de l'annonce sonore lorsqu'une porte est ouverte est disponible ici : [Aperçu annonce](https://twitter.com/ago_projects/status/1695517795058848168)
 
 # 2. Installation
-1. Rendez-vous sur ce lien [omsistuff.fr](https://omsistuff.fr)
+1. Rendez-vous sur ce lien [omsistuff.fr](https://omsistuff.fr/pack/pack-girouettes-et-annonces-parisgo/961?ref=copy_url&ref_label=from_logged_user&ref_value=9ec50e64a4a5f03075dab5d6dd063a85)
 2. Appuyer sur le bouton **Télécharger**
 3. Ouvrez l'archive et votre dossier OMSI 2 situé à l'adresse suivante `C:\Program Files (x86)\Steam\steamapps\common\`
 4. Décompresser l'archive dans ce dossier
