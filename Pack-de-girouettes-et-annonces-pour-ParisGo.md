@@ -1,0 +1,72 @@
+<p align="center">
+  <img width="80%" height="80%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/banners/Girouettes_Annonces_ParisGo.svg">
+</p>
+
+Sur ce wiki, vous trouverez toutes les informations nécessaires pour le bon fonctionnement du mod.
+
+## Table des matières
+
+- [1. Introduction](#1-introduction)
+- [2. Installation](#2-installation)
+- [3. Codes girouettes](#3-codes-girouettes)
+- [4. Crédits](#4-crédits)
+- [5. Changelog](#5-changelog)
+
+# 1. Introduction
+Dans ce pack, vous trouverez des hofs Krueger K++ version Parisine et Hanover RATP avec des annonces vocales style RATP. Par ailleurs, l'annonce "Église Saint-Gervais" ne marche pas pour le service Saint-Paul direction Clémenceau.
+
+En cas de problème vous pouvez nous contacter via Instagram, Twitter/X ou directement sur GitHub : [Ouvrir une issue](https://github.com/AgoProjects/agoprojects-omsi2/issues/new/choose)
+
+Ce mod est soumis au copyright CC BY NC ND 4.0.
+
+Ce mod contient les .hof suivant :
+- ParisGo Parisine K++ - Monochrome orange/blanc
+- ParisGo Parisine K++ - Polychrome orange/blanc
+- ParisGo Hanover RATP K++ - Monochrome orange/blanc
+- ParisGo Hanover RATP K++ - Polychrome orange/blanc
+
+<p align="center">
+  <img width="50%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/OMSI2_20230826_213403.jpg?raw=true">&nbsp;
+</p>
+
+<p align="center">
+  <img width="50%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/OMSI2_20230826_220143.jpg?raw=true">&nbsp;
+</p>
+
+Un aperçu de l'annonce sonore lorsqu'une porte est ouverte est disponible ici : [Aperçu annonce](https://twitter.com/ago_projects/status/1695517795058848168)
+
+# 2. Installation
+1. Rendez-vous sur ce lien [omsistuff.fr](https://omsistuff.fr)
+2. Appuyer sur le bouton **Télécharger**
+3. Ouvrez l'archive et votre dossier OMSI 2 situé à l'adresse suivante `C:\Program Files (x86)\Steam\steamapps\common\`
+4. Décompresser l'archive dans ce dossier
+5. **IMPORTANT** : Rendez compatibles les annonces sur les SAE Français avec ce [tutoriel](https://github.com/AgoProjects/agoprojects-omsi2/wiki/Annonces-sonores-sur-les-SAE-fran%C3%A7ais), allez directement à la partie 2 et 3, la partie 1 est déjà faite.
+
+⚠ Les hofs ne sont préinstallés dans aucun véhicule, pour installer un .hof, copiez-collez le hof que vous souhaitez dans le bus que vous souhaitez (**Attention, veillez à ce que le bus soit compatible avec le .hof choisi !**).
+
+Une fois dans le jeu, dans le menu de sélection du dépôt, choisissez `ParisGo`.
+
+# 3. Codes girouettes
+
+Voici un tableau avec les codes girouettes disponible dans les .hof.
+
+| Affichage      | Ligne | Route | Destination | Remarque |
+| :------------- | :---: | :---: | :---------: | :------- |
+| Sans Voyageurs |  n/a  |  n/a  |     001     |          |
+| En Pause       |  n/a  |  n/a  |     002     |          |
+| 78 Clémenceau  | 00780 |  01   |     781     |          |
+| 78 Saint-Paul  | 00780 |  02   |     782     |          |
+| 79 Clémenceau  |  n/a  |  01   |     792     |          |
+| 79 Nation      |  n/a  |  n/a  |     791     |          |
+
+# 4. Crédits
+- Girouettes : Creametis
+- Annonces vocales : Show
+- Bêta test : Creametis, Tkt, Klarky
+
+Avec l'aide d'Adel
+
+# 5. Changelog
+27/08/2023 - 1.0 : Release
+
+> Ago'Projects - Pack de girouettes et d'annonces sonores pour ParisGo
