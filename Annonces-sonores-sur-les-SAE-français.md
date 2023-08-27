@@ -15,8 +15,9 @@ Avant de modifier les scripts afin d'avoir une annonce sonore lorsqu'on ouvre le
 1. Tout d'abord aller dans le dossier où se trouvent les annonces vocales de la map `Announcements\..` ou Enregistrez une annonce dans le dossier "Announcements" de la map/.hof
 2. Renommez ou nommez le fichier sonore de cette manière `Numéro de ligne_Nom du terminus_#target` et faites une copie en remplaçant `_#target` en `_#ext`, `Numéro de ligne_Nom du terminus_#ext`
 
+Le "Nom du terminus" a un format spécial, le nom du terminus doit avoir des espaces autour du nom qui sont définits dans le fichier .hof. Il y a 2 méthodes pour y procéder.
+
 ### Méthode 1
-Le "Nom du terminus" a un format spécial, le nom du terminus doit avoir des espaces autour du nom qui sont définits dans le fichier .hof.
 1. Ouvrez le fichier .hof dans un éditeur de texte (Exemple : Bloc note, Notepad, mais le plus conseillé est Visual Studio Code car il visualise mieux les TAB et espaces)
 2. Descendez vers `[addterminus_list]`
 3. Trouvez le terminus associé à l'annonce
