@@ -24,7 +24,9 @@ Ce mod contient les .hof suivant :
 - ParisGo Parisine K++ - Polychrome orange/blanc
 - ParisGo Hanover RATP K++ - Monochrome orange/blanc
 - ParisGo Hanover RATP K++ - Polychrome orange/blanc
-- ParisGo K+ - Pastilles (Compatible Rollband et bandeaux)
+- ParisGo K+ - Pastilles
+
+Compatible rollband et bandeaux pour le Renault Agora S €2 RATP de TheFmrr.
 
 <p align="center">
   <img width="50%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/OMSI2_20230826_213403.jpg?raw=true">
@@ -48,7 +50,7 @@ Un aperçu de l'annonce sonore lorsqu'une porte est ouverte est disponible ici :
 4. Décompresser l'archive dans ce dossier
 5. **IMPORTANT** : Rendez compatibles les annonces sur les SAE Français avec ce [tutoriel](https://github.com/AgoProjects/agoprojects-omsi2/wiki/Annonces-sonores-sur-les-SAE-fran%C3%A7ais), allez directement à la partie 2 et 3, la partie 1 est déjà faite.
 
-⚠ Les hofs ne sont préinstallés dans aucun véhicule, pour installer un .hof, copiez-collez le hof que vous souhaitez dans le bus que vous souhaitez (**Attention, veillez à ce que le bus soit compatible avec le .hof choisi !**). De plus, le .hof pastille est compatible avec la rollband et les bandeaux du Renault Agora S €2 RATP de TheFmrr.
+⚠ Les hofs ne sont préinstallés dans aucun véhicule, pour installer un .hof, copiez-collez le hof que vous souhaitez dans le bus que vous souhaitez (**Attention, veillez à ce que le bus soit compatible avec le .hof choisi !**). De plus, les .hof est compatible avec la rollband et les bandeaux du Renault Agora S €2 RATP de TheFmrr.
 
 Une fois dans le jeu, dans le menu de sélection du dépôt, choisissez `ParisGo`.
 
