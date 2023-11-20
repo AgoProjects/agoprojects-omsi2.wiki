@@ -74,6 +74,7 @@ Avec l'aide d'Adel
 
 # 5. Changelog
 20/11/2023 - Pastilles 1.1 : .hof compatible K+ (Pastilles) avec l'ajout des bandeaux/rollband pour le Renault Agora S €2 RATP de TheFmrr
+
 27/08/2023 - 1.0 : Release
 
 > Ago'Projects - Pack de girouettes et d'annonces sonores pour ParisGo
