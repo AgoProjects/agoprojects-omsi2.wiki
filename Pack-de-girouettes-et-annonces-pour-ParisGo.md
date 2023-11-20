@@ -62,7 +62,7 @@ Voici un tableau avec les codes girouettes disponible dans les .hof.
 | En Pause       |  n/a  |  n/a  |     002     |          |
 | 78 Clémenceau  | 07800 |  01   |     781     |          |
 | 78 Saint-Paul  | 07800 |  02   |     782     |          |
-| 79 Clémenceau  |  n/a  |  01   |     792     |          |
+| 79 Clémenceau  |  n/a  |  n/a  |     792     |          |
 | 79 Nation      |  n/a  |  n/a  |     791     |          |
 
 # 4. Crédits
@@ -74,7 +74,6 @@ Avec l'aide d'Adel
 
 # 5. Changelog
 20/11/2023 - Pastilles 1.1 : .hof compatible K+ (Pastilles) avec l'ajout des bandeaux/rollband pour le Renault Agora S €2 RATP de TheFmrr
-
 27/08/2023 - 1.0 : Release
 
 > Ago'Projects - Pack de girouettes et d'annonces sonores pour ParisGo
