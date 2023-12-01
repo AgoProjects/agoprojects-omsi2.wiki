@@ -39,13 +39,15 @@ Compatible rollband et bandeaux pour le Renault Agora S €2 RATP de TheFmrr.
 
 ### Aperçu des annonces sonore
 
+Activer le son !
+
 - Annonce de la ligne
 
-https://github.com/AgoProjects/agoprojects-omsi2/assets/46968067/fc337dba-0823-4b1c-a2cd-8ad62b3df1b3
+https://github.com/AgoProjects/agoprojects-omsi2/assets/46968067/c5ec18c0-9ee4-45b5-bdbd-352cdeb0c0af
 
 - Annonce de l'arrêt
 
-https://github.com/AgoProjects/agoprojects-omsi2/assets/46968067/5c99da87-714f-4249-93ae-5301dcfe56d5
+https://github.com/AgoProjects/agoprojects-omsi2/assets/46968067/f2ff8bf2-18a6-4cc4-9925-41077bfdc049
 
 # 2. Installation
 1. Rendez-vous sur ce lien [omsistuff.fr](https://omsistuff.fr/pack/pack-girouettes-et-annonces-parisgo/961?ref=copy_url&ref_label=from_logged_user&ref_value=9ec50e64a4a5f03075dab5d6dd063a85)
