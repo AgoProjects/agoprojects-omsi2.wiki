@@ -7,6 +7,8 @@ Sur ce wiki, vous trouverez toutes les informations nécessaires pour le bon fon
 ## Table des matières
 
 - [1. Introduction](#1-introduction)
+    - [Galerie](#galerie)
+    - [Aperçu des annonces sonore](#aperçu-des-annonces-sonore)
 - [2. Installation](#2-installation)
 - [3. Codes girouettes](#3-codes-girouettes)
 - [4. Crédits](#4-crédits)
@@ -30,18 +32,10 @@ Compatible rollband et bandeaux pour le Renault Agora S €2 RATP de TheFmrr.
 
 ### Galerie
 
-<p align="center">
-  <img width="50%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/OMSI2_20230826_213403.jpg?raw=true">
-</p>
-<p align="center">
-  <img width="50%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/OMSI2_20230826_220143.jpg?raw=true">
-</p>
-<p align="center">
-  <img width="50%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/OMSI2_20231120_101957.jpg">
-</p>
-<p align="center">
-  <img width="50%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/OMSI2_20231120_102313.jpg">
-</p>
+| | |
+| :---: | :---: |
+| <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/OMSI2_20230826_213403.jpg?raw=true"> | <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/OMSI2_20230826_220143.jpg?raw=true"> |
+| <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/OMSI2_20231120_101957.jpg"> | <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/OMSI2_20231120_102313.jpg"> |
 
 ### Aperçu des annonces sonore
 
