@@ -28,6 +28,8 @@ Ce mod contient les .hof suivant :
 
 Compatible rollband et bandeaux pour le Renault Agora S €2 RATP de TheFmrr.
 
+### Galerie
+
 <p align="center">
   <img width="50%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/OMSI2_20230826_213403.jpg?raw=true">
 </p>
@@ -41,7 +43,15 @@ Compatible rollband et bandeaux pour le Renault Agora S €2 RATP de TheFmrr.
   <img width="50%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/OMSI2_20231120_102313.jpg">
 </p>
 
-Un aperçu de l'annonce sonore lorsqu'une porte est ouverte est disponible ici : [Aperçu annonce](https://twitter.com/ago_projects/status/1695517795058848168)
+### Aperçu des annonces sonore
+
+- Annonce de la ligne
+
+https://github.com/AgoProjects/agoprojects-omsi2/assets/46968067/fc337dba-0823-4b1c-a2cd-8ad62b3df1b3
+
+- Annonce de l'arrêt
+
+https://github.com/AgoProjects/agoprojects-omsi2/assets/46968067/5c99da87-714f-4249-93ae-5301dcfe56d5
 
 # 2. Installation
 1. Rendez-vous sur ce lien [omsistuff.fr](https://omsistuff.fr/pack/pack-girouettes-et-annonces-parisgo/961?ref=copy_url&ref_label=from_logged_user&ref_value=9ec50e64a4a5f03075dab5d6dd063a85)
