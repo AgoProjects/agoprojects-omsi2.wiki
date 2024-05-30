@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="80%" height="80%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/banners/Girouettes_Annonces_ParisGo.svg">
+  <img width="80%" height="80%" src="https://raw.githubusercontent.com/AgoProjects/agoprojects-omsi2/04dc04910115e2ee61879aa4877edb9b2353a73d/images/banners/Frame%20118.svg">
 </p>
 
 Sur ce wiki, vous trouverez toutes les informations nécessaires pour le bon fonctionnement du mod.
@@ -34,8 +34,8 @@ Compatible rollband et bandeaux pour le Renault Agora S €2 RATP de TheFmrr.
 
 | | |
 | :---: | :---: |
-| <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/OMSI2_20230826_213403.jpg?raw=true"> | <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/OMSI2_20230826_220143.jpg?raw=true"> |
-| <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/OMSI2_20231120_101957.jpg"> | <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/OMSI2_20231120_102313.jpg"> |
+| <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/OMSI2_20240530_123432.jpg?raw=true"> | <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/OMSI2_20240530_122646.jpg?raw=true"> |
+| <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/OMSI2_20240530_122433.jpg?raw=true"> | <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/OMSI2_20240530_123847.jpg?raw=true"> |
 
 ### Aperçu des annonces sonore
 
@@ -64,23 +64,26 @@ Une fois dans le jeu, dans le menu de sélection du dépôt, choisissez `ParisGo
 
 Voici un tableau avec les codes girouettes disponible dans les .hof.
 
-| Affichage      | Ligne | Route | Destination | Remarque |
-| :------------- | :---: | :---: | :---------: | :------- |
-| Sans Voyageurs |  n/a  |  n/a  |     001     |          |
-| En Pause       |  n/a  |  n/a  |     002     |          |
-| 78 Clémenceau  | 07800 |  01   |     781     |          |
-| 78 Saint-Paul  | 07800 |  02   |     782     |          |
-| 79 Clémenceau  |  n/a  |  n/a  |     792     |          |
-| 79 Nation      |  n/a  |  n/a  |     791     |          |
+| Affichage         | Ligne | Route | Destination | Remarque                                                          |
+|:----------------- |:-----:|:-----:|:-----------:|:----------------------------------------------------------------- |
+| Sans Voyageur     |  n/a  |  n/a  |     001     |                                                                   |
+| Retour Centre Bus |  n/a  |  n/a  |     002     | Disponible seulement pour les hofs avec la programmation Hanover. |
+| 78 Clémenceau     | 07800 |  01   |     781     |                                                                   |
+| 78 Saint-Paul     | 07800 |  02   |     782     |                                                                   |
+| 79 Clémenceau     |  n/a  |  n/a  |     792     |                                                                   |
+| 79 Nation         |  n/a  |  n/a  |     791     |                                                                   |
 
 # 4. Crédits
-- Girouettes : Creametis
+- Girouettes : Creametis, Show
 - Annonces vocales : Show
+- Ressources : Tkt, Stevenson, Ano38
 - Bêta test : Creametis, Tkt, Klarky, Mahamadou
 
 Avec l'aide d'Adel
 
 # 5. Changelog
+30/05/2024 - Diodes 1.2 : Modifications des girouettes LED, suppression de la girouette "En Pause", ajout de la girouette "Retour Centre Bus" pour la programmation Hanover.
+
 20/11/2023 - Pastilles 1.1 : .hof compatible K+ (Pastilles) avec l'ajout des bandeaux/rollband pour le Renault Agora S €2 RATP de TheFmrr
 
 27/08/2023 - 1.0 : Release
