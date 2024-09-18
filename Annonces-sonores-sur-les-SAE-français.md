@@ -67,14 +67,16 @@ Ainsi, vous devez avoir 2 mêmes fichiers sonores, un qui finit par `_#target` e
 
     {endif}
    ```
-6. Copiez la partie `0 (M.V.GetDepotStringGlobal) "St-Servan" $=` et collez-là à côté sur la même ligne. Ajoutez ensuite `|` selon le nombre de noms de dossiers "Announcements" que vous avez ajouté. Remplacez également le nom du dépôt "Saint-Servan" par le nom du dossier "Announcements" que vous avez trouvé à l'étape 1. Par exemple, si vous avez deux dossiers "Announcements", vous obtiendrez le code suivant :
+6. Copiez la partie `0 (M.V.GetDepotStringGlobal) "St-Servan" $=` et collez-là en faisant un retour à la ligne, puis ajoutez `||`. Remplacez également le nom du dépôt qui se trouvent entre les guillemets par le nom du dossier "Announcements" que vous avez trouvé à l'étape 1. Par exemple :
     ```            
-        0 (M.V.GetDepotStringGlobal) "St-Servan" $= 0 (M.V.GetDepotStringGlobal) "Grundorf" $= 0 (M.V.GetDepotStringGlobal) "Horizon16" $= 0 (M.V.GetDepotStringGlobal) "ParisGo" $= ||||
+        0 (M.V.GetDepotStringGlobal) "St-Servan" $= 
+        0 (M.V.GetDepotStringGlobal) "Grundorf" $= ||
+        0 (M.V.GetDepotStringGlobal) "Horizon16" $= ||
         {if}
 
             l0 (L.$.Businfo_TTLineString) $+ "_" $+
             (M.V.GetTTTerminusIndex) 0 (M.V.GetTerminusString) $+
-            "_#target" $+ s0
+            "_#ext" $+ s0
 
         {endif}
         {endif}
@@ -104,9 +106,11 @@ Ainsi, vous devez avoir 2 mêmes fichiers sonores, un qui finit par `_#target` e
 
     {endif}
    ```
-6. Copiez la partie `0 (M.V.GetDepotStringGlobal) "St-Servan" $=` et collez-là à côté sur la même ligne. Ajoutez ensuite `|` selon le nombre de noms de dossiers "Announcements" que vous avez ajouté. Remplacez également le nom du dépôt qui se trouvent entre les guillemets par le nom du dossier "Announcements" que vous avez trouvé à l'étape 1. Par exemple, si vous avez deux dossiers "Announcements", vous obtiendrez le code suivant :
+6. Copiez la partie `0 (M.V.GetDepotStringGlobal) "St-Servan" $=` et collez-là en faisant un retour à la ligne, puis ajoutez `||`. Remplacez également le nom du dépôt qui se trouvent entre les guillemets par le nom du dossier "Announcements" que vous avez trouvé à l'étape 1. Par exemple :
     ```            
-        0 (M.V.GetDepotStringGlobal) "St-Servan" $= 0 (M.V.GetDepotStringGlobal) "Grundorf" $= 0 (M.V.GetDepotStringGlobal) "Horizon16" $= |||
+        0 (M.V.GetDepotStringGlobal) "St-Servan" $= 
+        0 (M.V.GetDepotStringGlobal) "Grundorf" $= ||
+        0 (M.V.GetDepotStringGlobal) "Horizon16" $= ||
         {if}
 
             l0 (L.$.Businfo_TTLineString) $+ "_" $+
