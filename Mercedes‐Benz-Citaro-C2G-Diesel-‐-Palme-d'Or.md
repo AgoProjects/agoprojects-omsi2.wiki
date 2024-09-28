@@ -1,11 +1,7 @@
-# Mercedes-Benz Citaro C2G Diesel - Palme d'Or
-
 Sur ce wiki, vous trouverez toutes les informations nécessaires pour le bon fonctionnement du mod.
 
 ## Table des matières
 
-- [Mercedes-Benz Citaro C2G Diesel - Palme d'Or](#mercedes-benz-citaro-c2g-diesel---palme-dor)
-  - [Table des matières](#table-des-matières)
 - [1. Introduction](#1-introduction)
   - [Les nouveautés sur le véhicule](#les-nouveautés-sur-le-véhicule)
 - [2. Installation](#2-installation)
