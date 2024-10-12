@@ -151,7 +151,7 @@ svr_logo_etoile_arriere
 - Repaints : Klarky
 - Bêta test : Groupe Ago'Projects
 
-Merci QB, Jihem et Nerosy pour les autorisations et différentes aides.
+Merci à QB, Jihem et Nerosy pour les autorisations et différentes aides.
 
 # 5. Changelog
 
