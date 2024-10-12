@@ -1,7 +1,11 @@
-Sur ce wiki, vous trouverez toutes les informations nécessaires pour le bon fonctionnement du mod.
+# Mercedes-Benz Citaro C2G Diesel - Palme d'Or
+
+Sur ce document, vous trouverez toutes les informations nécessaires pour le bon fonctionnement du mod.
 
 ## Table des matières
 
+- [Mercedes-Benz Citaro C2G Diesel - Palme d'Or](#mercedes-benz-citaro-c2g-diesel---palme-dor)
+  - [Table des matières](#table-des-matières)
 - [1. Introduction](#1-introduction)
   - [Les nouveautés sur le véhicule](#les-nouveautés-sur-le-véhicule)
 - [2. Installation](#2-installation)
@@ -10,16 +14,21 @@ Sur ce wiki, vous trouverez toutes les informations nécessaires pour le bon fon
     - [Pubs](#pubs)
     - [Vignette assurance](#vignette-assurance)
     - [Logos](#logos)
-- [4. Bug connu](#4-bug-connu)
-- [5. Crédits](#5-crédits)
-- [6. Changelog](#6-changelog)
+- [4. Crédits](#4-crédits)
+- [5. Changelog](#5-changelog)
 
 # 1. Introduction
-Dans ce mod, vous pouvez conduire la version diesel du Mercedes-Benz Citaro C2G €6 du DLC Saint-Servan avec plusieurs nouveaux éléments à bord du véhicle, dont une augmentation de la capacité à bord.
+Dans ce mod, vous pouvez conduire la version diesel du Mercedes-Benz Citaro C2G €6 du DLC Saint-Servan avec plusieurs nouveaux éléments à bord du véhicule, dont une augmentation de la capacité à bord et la montée par "toutes les portes". 
 
-En cas de problème vous pouvez nous contacter via Instagram, Twitter/X ou directement sur GitHub : [Ouvrir une issue](https://github.com/AgoProjects/agoprojects-omsi2/issues/new/choose)
+À cause de notre limitation à modifier les scripts du véhicule, les passagers vont principalement monter par la 1re et 2e porte, il sera rare de les voir monter par les portes de derrière. De plus, le DEV de la porte 4 ne marche pas. Par ailleurs, lorsque les passagers montent et que le DEV est activé pour la descente des passagers, la porte se refermera même si les passagers montent.
+
+Les templates sont dans le dossier "Addons/AgoProjects - Mercedes-Benz Citaro C2G Palme dOr".
+
+Une version IA du C2G n'est pas prévu à cause de différents bugs rencontrés.
 
 ## Les nouveautés sur le véhicule
+Suppression des feux de gabarits à l'avant, ils sont sur les clignotants avant :
+![](https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/OLLt470eqG.png?raw=true=1280x)
 
 Ajout du boîtier du répéteur de l'arrêt demandé "RAD.V3.P.RB" de Vignal :
 ![](https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/image%2031.png?raw=true=1280x)
@@ -42,6 +51,8 @@ Puis lors de la sélection du véhicule, dans le fabricant sélectionner "AgoPro
 
 # 3. Setvars
 Voici un tableau récapitulatif des setvars présents sur le véhicule.
+
+> Les photos servent uniquement d'illustration, d'où le fait que certains éléments sont différents.
 
 ### Ailes avant sur le toit
 
@@ -123,7 +134,7 @@ svr_logo_embleme
 | :--------: | :--------: |
 | <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/image%2013.png?raw=true">     | <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/image%2014.png?raw=true">     |
 
-Etoile Mercedes-Benz à l'arrière
+Étoile Mercedes-Benz à l'arrière
 ```
 [setvar]
 svr_logo_etoile_arriere
@@ -133,19 +144,17 @@ svr_logo_etoile_arriere
 | :--------: | :--------: |
 | <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/image%2028.png?raw=true">     | <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/image%2029.png?raw=true">     |
 
-# 4. Bug connu
-Le bouton DEV de la porte 3 est relié à l'ouverture de la porte 2 et 3.
-
-# 5. Crédits
+# 4. Crédits
 - Modèles 3D : DLC Saint-Servan, Showtc
+- Scripts (Passagers, portes) : Klarky, TheFmrr
 - Textures : DLC Saint-Servan, Showtc
 - Repaints : Klarky
 - Bêta test : Groupe Ago'Projects
 
-Merci QB et Jihem
+Merci QB, Jihem et Nerosy pour les autorisations et différentes aides.
 
-# 6. Changelog
+# 5. Changelog
 
-27/08/2023 - 1.0 : Sortie initiale
+13/10/2024 - 1.0 : Sortie initiale
 
 > Ago'Projects - Mercedes-Benz Citaro C2G Diesel - Palme d'Or
