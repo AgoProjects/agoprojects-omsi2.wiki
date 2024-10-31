@@ -15,6 +15,7 @@ Dans ce mod, vous pouvez mettre des annonces pour les déviations lors de l'ouve
 | <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/Saint-Servan_Deviation/GDsrvOPp7p.png?raw=true">     | <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/Saint-Servan_Deviation/GDsrvOPp7p512.png?raw=true">     |
 
 - Aperçu de l'annonce pour la ligne C24
+
 https://github.com/user-attachments/assets/7214f4a3-eb0c-44af-b147-da528ae18c1b
 
 # 2. Installation
