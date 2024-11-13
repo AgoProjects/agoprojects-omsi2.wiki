@@ -195,7 +195,7 @@ Merci à QB, Jihem et Nerosy pour les autorisations et différentes aides.
 
 # 5. Changelog
 
-13/11/2024 - 1.1 : 
+14/11/2024 - 1.1 : 
 ```diff
 + Modification du logo Mercedes-Benz (l'étoile)
 + Ajout des enjoliveurs
