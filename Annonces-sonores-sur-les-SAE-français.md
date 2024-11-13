@@ -1,138 +1,210 @@
-# Annonces sonores sur les SAE français
+# Mercedes-Benz Citaro C2G Diesel - Palme d'Or
 
-Sur ce wiki, vous trouverez toutes les informations nécessaires afin de rajouter les annonces sonores lorsqu'une porte est ouverte avec les SAE français, c'est-à-dire l'INEO et Businfo.
+Sur ce document, vous trouverez toutes les informations nécessaires pour le bon fonctionnement du mod.
 
 ## Table des matières
 
-- [1. Mise en place des annonces](#1-mise-en-place-des-annonces)
-- [2. Installation - Businfo Saint-Servan](#2-installation---businfo-saint-servan)
-- [3. Installation - Autres SAE français](#3-installation---autres-sae-français)
-- [4. Remerciement](#4-remerciement)
-- [5. Besoin d'aide?](#5-besoin-daide)
+- [Mercedes-Benz Citaro C2G Diesel - Palme d'Or](#mercedes-benz-citaro-c2g-diesel---palme-dor)
+  - [Table des matières](#table-des-matières)
+- [1. Introduction](#1-introduction)
+  - [Les nouveautés sur le véhicule](#les-nouveautés-sur-le-véhicule)
+- [2. Installation](#2-installation)
+- [3. Setvars](#3-setvars)
+    - [Ailes avant sur le toit](#ailes-avant-sur-le-toit)
+    - [Pubs](#pubs)
+    - [Vignette assurance](#vignette-assurance)
+    - [Logos](#logos)
+- [4. Crédits](#4-crédits)
+- [5. Changelog](#5-changelog)
 
-# 1. Mise en place des annonces
-Avant de modifier les scripts afin d'avoir une annonce sonore lorsqu'on ouvre les portes, il faut rendre compatible les fichiers sonores.
-1. Tout d'abord aller dans le dossier où se trouvent les annonces vocales de la map `Announcements\..` ou Enregistrez une annonce dans le dossier "Announcements" de la map/.hof
-2. Renommez ou nommez le fichier sonore de cette manière `Numéro de ligne_Nom du terminus_#target` et faites une copie en remplaçant `_#target` en `_#ext`, `Numéro de ligne_Nom du terminus_#ext`
+# 1. Introduction
+Dans ce mod, vous pouvez conduire la version diesel du Mercedes-Benz Citaro C2G €6 du DLC Saint-Servan avec plusieurs nouveaux éléments à bord du véhicule, dont une augmentation de la capacité à bord et la montée par "toutes les portes". 
 
-Le "Nom du terminus" a un format spécial, le nom du terminus doit avoir des espaces autour du nom qui sont définits dans le fichier .hof. Il y a 2 méthodes pour y procéder.
+À cause de notre limitation à modifier les scripts du véhicule, les passagers vont principalement monter par la 1re et 2e porte, il sera rare de les voir monter par les portes de derrière. De plus, le DEV de la porte 4 ne marche pas. Par ailleurs, lorsque les passagers montent et que le DEV est activé pour la descente des passagers, la porte se refermera même si les passagers montent.
 
-### Méthode 1
-1. Ouvrez le fichier .hof dans un éditeur de texte (Exemple : Bloc note, Notepad, mais le plus conseillé est Visual Studio Code car il visualise mieux les TAB et espaces)
-2. Descendez vers `[addterminus_list]`
-3. Trouvez le terminus associé à l'annonce
-4. Normalement vous trouvez ceci `Num. Ligne  Arrêt  ARRÊT`, occupez vous uniquement du 2e nom d'arrêt qui est généralement en majuscule. Par ailleurs il correspond au "Nom du terminus" à mettre dans le nom du fichier.
+Les templates sont dans le dossier "Addons/AgoProjects - Mercedes-Benz Citaro C2G Palme dOr".
 
-> i. Lorsque vous allez sélectionner autour du nom de l'arrêt, vous allez avoir 2 types d'espaces
-> - Le TAB - espace long : ![Sélection TAB dans le Bloc-notes](https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/TAB_bn.gif) ![Sélection TAB dans Visual Studio Code](https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/TAB_VSCode.gif)
-> - L'espace - espace court, le commun : ![Sélection espace dans le Bloc-Notes](https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/Space_Bn.gif) ![Sélection espace dans Visual Studio Code](https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/Space_VSCode.gif)
-> Nous allons uniquement nous intéresser aux espaces simples
+Une version IA du C2G n'est pas prévu à cause de différents bugs rencontrés.
 
-> i2. Sur Visual Studio Code les TAB sont matérialisés par une flèche, et les espaces par des points centrés.
+## Les nouveautés sur le véhicule
+Suppression des feux de gabarits à l'avant, ils sont sur les clignotants avant :
+![](https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/OLLt470eqG.png?raw=true=1280x)
 
-> Astuce : La sélection entre les espaces et TABS n'ont pas la même sensiblité.
+Ajout du boîtier du répéteur de l'arrêt demandé "RAD.V3.P.RB" de Vignal :
+![](https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/image%2031.png?raw=true=1280x)
 
-5. A gauche de la première lettre de l'arrêt en majusucle maintenez et glissez votre souris jusqu'à ce que vous buttez sur un TAB tout en comptant le nombre d'espaces simples. Faites de même à droite. Par ailleurs certains hof ont uniquement un TAB à gauche entre l'arrêt sans majuscule et avec majusucle, il y a donc aucun espace.
-6. Reportez le nombre d'espace à gauche et à droite que vous avez comptez à mettre dans le nom du fichier.
+Ajout de boutons "Arrêt demandé" pour les places prioritaire et PMR de la marque Mafelec, dont des pictogrammes : 
+![](https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/image%2034.png?raw=true=1280x)
 
-Exemple, l'arrêt "Clémenceau" a pour nom dans le .hof `279	Clemenceau	CLEMENCEAU      	`, nous allons prendre le CLEMENCEAU qui se situe à la droite du nom de l'arrêt qui suit le numéro de ligne, à gauche de CLEMENCEAU se situe un TAB, donc non comptabilisé pour le nom du fichier final, puis 6 espaces et un TAB à droite de CLEMENCEAU, nous allons donc mettre 6 espaces à droite de CLEMENCEAU dans le fichier final. Ainsi, les fichiers `78_CLEMENCEAU      _#ext.wav` et `78_CLEMENCEAU      _#target.wav` sont les mêmes fichiers avec la même annonce, mais seule la fin change pour les rendre compatibles avec les SAE ; et le numéro de ligne correspond au numéro de ligne présent sur la fiche de service.
+Ajout de boutons "Self service" sur les portes :
+![](https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/image%2030.png?raw=true=1280x)
 
-### Méthode 2
-1. Lancez un service sur OMSI
-2. Ouvrez le logfile
-3. Repérez la ligne où OMSI indique qu'il manque un fichier sonore terminant soit par `_#target.wav` ou `_#ext.wav` - Exemple : `Warning:       Soundfile vehicles\M-M_GX337G_RATP\sound\..\..\Announcements\ParisGo\78_CLEMENCEAU      _#target.wav does not exist!`
-4. Copiez le nom du fichier indiqué par OMSI sur le fichier sonore dans le dossier
+Ajout de plusieurs autres éléments :
+| | |
+| :--------: | :--------: |
+| <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/image%2033.png?raw=true">     | <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/image%2032.png?raw=true">     |
 
-De plus, "Numéro de ligne" correspond au numéro de ligne à taper sur l'ibis. ![Ligne à prendre pour le nom de fichier](https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/Ligne.png)
+# 2. Installation
+Décompresser l'archive dans votre dossier "OMSI 2".
 
-Ainsi, vous devez avoir 2 mêmes fichiers sonores, un qui finit par `_#target` et un autre par `_#ext`.
+Puis lors de la sélection du véhicule, dans le fabricant sélectionner "AgoProjects - Saint-Servan" puis le véhicule "C2G".
 
-# 2. Installation - Businfo Saint-Servan
-1. Tout d'abord, munissez-vous du nom du dossier "Announcements" associé au fichier .hof, trouvable soit dans le dossier qui se situe "Announcements", soit le nom du dossier "Announcements" dans le fichier .hof trouvable sur HOF Suite ou sous le chiffre dans le [global-strings]
-2. Rendez-vous dans le dossier script d'un des bus du DLC Saint-Servan
-3. Allez dans `..\Scripts\Businfo` et ouvrez le fichier `Businfo.osc`
-4. Faites `CTRL + F` et tapez `#target`
-5. Lorsque vous trouvez ce code
-   ```            
-        0 (M.V.GetDepotStringGlobal) "St-Servan" $=
-        {if}
+# 3. Setvars
+Voici un tableau récapitulatif des setvars présents sur le véhicule.
 
-            l0 (L.$.Businfo_TTLineString) $+ "_" $+
-            (M.V.GetTTTerminusIndex) 0 (M.V.GetTerminusString) $+
-            "_#target" $+ s0
+> Les photos servent uniquement d'illustration, d'où le fait que certains éléments sont différents.
 
-        {endif}
-        {endif}
-        {endif}
+### Ailes avant sur le toit
 
-    {endif}
-   ```
-6. Copiez la partie `0 (M.V.GetDepotStringGlobal) "St-Servan" $=` et collez-là en faisant un retour à la ligne, puis ajoutez `||`. Remplacez également le nom du dépôt qui se trouvent entre les guillemets par le nom du dossier "Announcements" que vous avez trouvé à l'étape 1. Par exemple :
-    ```            
-        0 (M.V.GetDepotStringGlobal) "St-Servan" $= 
-        0 (M.V.GetDepotStringGlobal) "Grundorf" $= ||
-        0 (M.V.GetDepotStringGlobal) "Horizon16" $= ||
-        {if}
+```
+[setvar]
+svr_ailes
+0
+```
 
-            l0 (L.$.Businfo_TTLineString) $+ "_" $+
-            (M.V.GetTTTerminusIndex) 0 (M.V.GetTerminusString) $+
-            "_#ext" $+ s0
+| 0 - Par défaut | 1 - Activé |
+| :--------: | :--------: |
+| <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/image%2019.png?raw=true">     | <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/image%2020.png?raw=true">     |
 
-        {endif}
-        {endif}
-        {endif}
+### Pubs
 
-    {endif}
-    ```
-7. Sauvegardez le fichier
+Seulement pour les setvars `vis_cadres_pubs_avant_gauche`, `vis_cadres_pubs_avant_droite` et `vis_cadres_pubs_avant_droite`
 
-# 3. Installation - Autres SAE français
-1. Tout d'abord, munissez-vous du nom du dossier "Announcements" associé au fichier .hof, trouvable soit dans le dossier "Announcements", soit le nom du dossier "Announcements" dans le fichier .hof trouvable sur HOF Suite ou sous le chiffre dans le [global-strings]
-2. Rendez-vous dans le dossier script d'un des bus contenant un SAE et cherchez le .osc du SAE
-3. Ouvrez le fichier .osc
-4. Faites `CTRL + F` et tapez `#ext` ou `#target`
-5. Lorsque vous trouvez ce code
-   ```            
-        0 (M.V.GetDepotStringGlobal) "St-Servan" $=
-        {if}
+```
+[setvar]
+vis_cadres_pubs_avant_gauche
+0
 
-            l0 (L.$.Businfo_TTLineString) $+ "_" $+
-            (M.V.GetTTTerminusIndex) 0 (M.V.GetTerminusString) $+
-            "_#ext" $+ s0
+[setvar]
+vis_cadres_pubs_avant_droite
+0
 
-        {endif}
-        {endif}
-        {endif}
+[setvar]
+vis_cadres_pubs_arriere_gauche
+0
+```
+| 0 - Par défaut | 1 - Cadre | 2 - Cadre + pub |
+| :--------: | :--------: | :--------: |
+| <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/image%2021.png?raw=true">     | <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/image%2022.png?raw=true">     | <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/image%2023.png?raw=true">     |
 
-    {endif}
-   ```
-6. Copiez la partie `0 (M.V.GetDepotStringGlobal) "St-Servan" $=` et collez-là en faisant un retour à la ligne, puis ajoutez `||`. Remplacez également le nom du dépôt qui se trouvent entre les guillemets par le nom du dossier "Announcements" que vous avez trouvé à l'étape 1. Par exemple :
-    ```            
-        0 (M.V.GetDepotStringGlobal) "St-Servan" $= 
-        0 (M.V.GetDepotStringGlobal) "Grundorf" $= ||
-        0 (M.V.GetDepotStringGlobal) "Horizon16" $= ||
-        {if}
+Seulement pour le setvar `vis_cadres_pubs_arriere`
 
-            l0 (L.$.Businfo_TTLineString) $+ "_" $+
-            (M.V.GetTTTerminusIndex) 0 (M.V.GetTerminusString) $+
-            "_#ext" $+ s0
+```
+[setvar]
+vis_cadres_pubs_arriere
+0
+```
+| 0 - Par défaut | 1 - Cadre (petit) | 2 - Cadre | 3 - Cadre + pub |
+| :--------: | :--------: | :--------: | :--------: |
+| <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/image%2024.png?raw=true">     | <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/image%2025.png?raw=true">     | <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/image%2026.png?raw=true">     | <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/image%2027.png?raw=true">     |
 
-        {endif}
-        {endif}
-        {endif}
+### Vignette assurance
 
-    {endif}
-    ```
-7. Sauvegardez le fichier
+```
+[setvar]
+vis_vignette_assurance
+0
+```
+| 0 - Par défaut | 1 - Activé |
+| :--------: | :--------: |
+| <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/image%2017.png?raw=true">     | <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/image%2018.png?raw=true">     |
 
-Par ailleurs si dans le fichier .osc le code est en `_#target` ou `_#ext` ne changez pas le code.
 
-> i. Les extraits de code sont à titre d'exemple.
+### Témoins de serrage
 
-# 4. Remerciement
-Merci Fourkane pour les explications des scripts.
+```
+[setvar]
+svr_temoins_serrage_avant
+0
 
-# 5. Besoin d'aide?
-Si vous avez besoin d'une aide, vous pouvez nous contacter sur les réseaux (Instagram, Twitter/X) trouvables sur [Ici !](https://github.com/AgoProjects/agoprojects-omsi2) ou sur Discord.
+[setvar]
+svr_temoins_serrage_milieu
+0
 
-> Ago'Projects - Wiki sur les annonces sonores pour les SAE français
+[setvar]
+svr_temoins_serrage_arriere
+0
+```
+
+| 0 - Par défaut | 1 - Activé |
+| :--------: | :--------: |
+| <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/i4URSY6gvL.png?raw=true">     | <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/Y5no8K0KJf.png?raw=true">     |
+
+### Enjoliveurs
+Pour ce setvar, il est conseillé d'enlever les témoins de serrage.
+```
+[setvar]
+svr_enjoliveurs_avant
+0
+
+[setvar]
+svr_enjoliveurs_milieu
+1
+
+[setvar]
+svr_enjoliveurs_arriere
+0
+```
+
+| 0 - Par défaut | 1 - Activé |
+| :--------: | :--------: |
+| <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/i4URSY6gvL.png?raw=true">     | <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/MeqU8vzRTF.png?raw=true">     |
+
+> Il est possible que dans une prochaine version, les setvars ci-dessous changent.
+
+### Logos
+
+Logo bluetec
+```
+[setvar]
+svr_logo_bluetec
+0
+```
+| 0 - Par défaut | 1 - Activé |
+| :--------: | :--------: |
+| <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/image%2015.png?raw=true">     | <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/image%2016.png?raw=true">     |
+
+Emblême Mercedes-Benz
+```
+[setvar]
+svr_logo_embleme
+0
+```
+| 0 - Par défaut | 1 - Activé |
+| :--------: | :--------: |
+| <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/image%2013.png?raw=true">     | <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/image%2014.png?raw=true">     |
+
+Étoile Mercedes-Benz à l'arrière
+```
+[setvar]
+svr_logo_etoile_arriere
+0
+```
+| 0 - Par défaut | 1 - Activé |
+| :--------: | :--------: |
+| <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/image%2028.png?raw=true">     | <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/image%2029.png?raw=true">     |
+
+# 4. Crédits
+- Modèles 3D : DLC Saint-Servan, Showtc
+- Scripts (Passagers, portes) : Klarky, TheFmrr
+- Textures : DLC Saint-Servan, Showtc
+- Repaints : Klarky
+- Bêta test : Groupe Ago'Projects
+
+Merci à QB, Jihem et Nerosy pour les autorisations et différentes aides.
+
+# 5. Changelog
+
+13/11/2024 - 1.1 : 
+```diff
++ Modification du logo Mercedes-Benz (l'étoile)
++ Ajout des enjoliveurs
++ Ajout de setvars pour les témoins de serrage
+```
+
+13/10/2024 - 1.0 :
+```diff
++ Sortie initiale
+```
+
+> Ago'Projects - Mercedes-Benz Citaro C2G Diesel - Palme d'Or
