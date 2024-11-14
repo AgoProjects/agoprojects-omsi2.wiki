@@ -110,6 +110,46 @@ vis_vignette_assurance
 | <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/image%2017.png?raw=true">     | <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/image%2018.png?raw=true">     |
 
 
+### Témoins de serrage
+
+```
+[setvar]
+svr_temoins_serrage_avant
+0
+
+[setvar]
+svr_temoins_serrage_milieu
+0
+
+[setvar]
+svr_temoins_serrage_arriere
+0
+```
+
+| 0 - Par défaut | 1 - Activé |
+| :--------: | :--------: |
+| <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/i4URSY6gvL.png?raw=true">     | <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/Y5no8K0KJf.png?raw=true">     |
+
+### Enjoliveurs
+Pour ce setvar, il est conseillé d'enlever les témoins de serrage.
+```
+[setvar]
+svr_enjoliveurs_avant
+0
+
+[setvar]
+svr_enjoliveurs_milieu
+1
+
+[setvar]
+svr_enjoliveurs_arriere
+0
+```
+
+| 0 - Par défaut | 1 - Activé |
+| :--------: | :--------: |
+| <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/i4URSY6gvL.png?raw=true">     | <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/MeqU8vzRTF.png?raw=true">     |
+
 > Il est possible que dans une prochaine version, les setvars ci-dessous changent.
 
 ### Logos
@@ -155,6 +195,16 @@ Merci à QB, Jihem et Nerosy pour les autorisations et différentes aides.
 
 # 5. Changelog
 
-13/10/2024 - 1.0 : Sortie initiale
+14/11/2024 - 1.1 : 
+```diff
++ Modification du logo Mercedes-Benz (l'étoile)
++ Ajout des enjoliveurs
++ Ajout de setvars pour les témoins de serrage
+```
+
+13/10/2024 - 1.0 :
+```diff
++ Sortie initiale
+```
 
 > Ago'Projects - Mercedes-Benz Citaro C2G Diesel - Palme d'Or
