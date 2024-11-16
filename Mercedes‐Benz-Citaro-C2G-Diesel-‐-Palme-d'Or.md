@@ -192,8 +192,15 @@ svr_logo_etoile_arriere
 - Bêta test : Groupe Ago'Projects
 
 Merci à QB, Jihem et Nerosy pour les autorisations et différentes aides.
+Merci @zenon_zz, et @deleteduser39530a65 d'avoir remonté des bugs.
 
 # 5. Changelog
+
+16/11/2024 - 1.01 : 
+```diff
++ Ajout des fichiers manquants
+- Suppression d'un objet présent dans le cfg provenant d'un autre véhicule
+```
 
 14/11/2024 - 1.1 : 
 ```diff
