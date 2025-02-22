@@ -29,6 +29,7 @@ Par ailleurs, il est possible qu'il y ait des résidus lorsque la voix ne parle 
 | :--------: | :--------: |
 | <img width="100%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/AcapelaTuto/mX0Vxr9FB5.png?raw=true">     | <img width="100%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/AcapelaTuto/2H8Wn5lhjk.png?raw=true">     |
 
+Cependant, contrairement au site Acapela Box, il n'est pas possible de changer la vitesse de la voix, ni-même du ton.
 Et voilà, vous avez maintenant les voix du groupe Acapela utilisables où vous voulez !
 
 # 2. Démonstration
