@@ -273,7 +273,7 @@ trail_matrix
 beep
 0
 ```
-| 0 - Par défaut (Pas de son) | 1 - Bip de 2009-2001 | 2 - Bip à partir de 2011 comme les C2 |
+| 0 - Par défaut (Pas de son) | 1 - Bip de 2009-2011 | 2 - Bip à partir de 2011 comme les C2 |
 | :-------------------------: | :------------------: | :-----------------------------------: |
 |                             |                      |                                       |
 
