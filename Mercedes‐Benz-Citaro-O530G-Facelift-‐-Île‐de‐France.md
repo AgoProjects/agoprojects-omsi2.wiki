@@ -40,6 +40,8 @@ Par ailleurs, nous sommes au courant des bugs suivants :
 
 Les templates sont dans le dossier "Addons/AgoProjects - Mercedes-Benz Citaro O530 Facelift/O530G FL - IDF".
 
+Par ailleurs, le DLC "OMSI 2 Add-On Urbino Stadtbusfamilie" disposible ici : https://store.steampowered.com/app/935511/OMSI_2_AddOn_Urbino_Stadtbusfamilie/?l=french&curator_clanid=33010843 est obligatoire pour le bon fonctionnement du mod.
+
 # 2. Installation
 Décompresser l'archive dans votre dossier "OMSI 2".
 
