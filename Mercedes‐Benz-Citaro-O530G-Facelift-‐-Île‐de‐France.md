@@ -342,7 +342,7 @@ WheelR_IS
 - M-M : 3D des roues, cadres pub, Turboclim et clim, divers pictos 3D
 - Showtc : Rétroviseur tige, logos Mercedes-Benz en 3D, correction de 3D existantes
 - Creametis : Implémentation de l'INEO
-- Trans QB : avertissement sonore des portes 
+- QB : Avertissement sonore des portes 
 - Nerosy : INEO
 - Ago'Projects - OMSI 2 : Beta-tests
 
