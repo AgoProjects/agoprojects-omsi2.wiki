@@ -1,3 +1,5 @@
+# Solaris Urbino III Sobol - K++
+
 Sur ce document, vous trouverez toutes les informations nécessaires pour le bon fonctionnement du mod.
 
 ## Table des matières
@@ -26,6 +28,13 @@ Décompressez l'archive dans votre dossier 'OMSI 2'. Ensuite, allez dans le doss
 Merci Neokill et Creametis pour l'aide et adel.31 pour l'idée du Solaris AI.
 
 # 4. Changelog
+20/06/2025 - 1.01 :
+```diff
++ Ajout de la girouette latérale sur la fenêtre côté conducteur
++ Modification de la durée sur le changement des girouettes
+i. Aucun changement pour la version AI
+```
+
 20/06/2025 - 1.0 :
 ```diff
 + Sortie initiale
