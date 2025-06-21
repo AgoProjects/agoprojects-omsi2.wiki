@@ -2,7 +2,7 @@ Sur ce document, vous trouverez toutes les informations nécessaires pour le bon
 
 ## Table des matières
 
-- [Mercedes-Benz Citaro C2G BHNS - Palme d'Or](#mercedes-benz-citaro-c2g-bhns---palme-dor)
+- [Mercedes-Benz Citaro C2G BHNS/BHNS NGT - Palme d'Or](#mercedes-benz-citaro-c2g-bhnsbhns-ngt---palme-dor)
   - [Table des matières](#table-des-matières)
 - [1. Introduction](#1-introduction)
   - [Les nouveautés sur le véhicule](#les-nouveautés-sur-le-véhicule)
