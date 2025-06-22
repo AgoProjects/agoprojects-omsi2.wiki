@@ -26,20 +26,26 @@ Décompressez l'archive dans votre dossier 'OMSI 2'. Ensuite, allez dans le doss
 - Bêtas testeurs : Ago'Projects - OMSI 2
 
 Merci Neokill et Creametis pour l'aide et adel.31 pour l'idée du Solaris AI.
+Merci @thecodfouiny, @lmars08 pour le signalement.
 
 # 4. Changelog
-20/06/2025 - 1.01 :
+22/06/2025 - v1.02 :
+```diff
++ Ajout d'une 3D manquante
+```
+
+20/06/2025 - v1.01 :
 ```diff
 + Ajout de la girouette latérale sur la fenêtre côté conducteur
 + Modification de la durée sur le changement des girouettes
 i. Aucun changement pour la version AI
 ```
 
-20/06/2025 - 1.0 :
+20/06/2025 - v1.0 :
 ```diff
 + Sortie initiale
 ```
 
 Lors de l'exécution du script, Ago'Projects se réserve tous les droits de modification sur le dossier OMSI 2, dont la recherche sur le regedit afin de localiser le dossier OMSI 2.
 
-> Ago'Projects - Solaris Urbino III Sobol - Krueger++
+> Ago'Projects - Solaris Urbino III Sobol - Krueger++# Solaris Urbino III Sobol - K++
