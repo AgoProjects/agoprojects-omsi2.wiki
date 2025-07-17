@@ -13,6 +13,8 @@ Sur ce document, vous trouverez toutes les informations nécessaires pour le bon
     - [Ailes avant sur le toit](#ailes-avant-sur-le-toit)
     - [Pubs](#pubs)
     - [Vignette assurance](#vignette-assurance)
+    - [Témoins de serrage](#témoins-de-serrage)
+    - [Enjoliveurs](#enjoliveurs)
     - [Logos](#logos)
 - [4. Crédits](#4-crédits)
 - [5. Changelog](#5-changelog)
@@ -68,7 +70,7 @@ svr_ailes
 
 ### Pubs
 
-Seulement pour les setvars `vis_cadres_pubs_avant_gauche`, `vis_cadres_pubs_avant_droite` et `vis_cadres_pubs_avant_droite`
+Seulement pour les setvars `vis_cadres_pubs_avant_gauche`, `vis_cadres_pubs_avant_droite` et `vis_cadres_pubs_arriere_gauche`
 
 ```
 [setvar]
@@ -128,7 +130,7 @@ svr_temoins_serrage_arriere
 
 | 0 - Par défaut | 1 - Activé |
 | :--------: | :--------: |
-| <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/i4URSY6gvL.png?raw=true">     | <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/Y5no8K0KJf.png?raw=true">     |
+|   <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/Y5no8K0KJf.png?raw=true">  | <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/i4URSY6gvL.png?raw=true">     |
 
 ### Enjoliveurs
 Pour ce setvar, il est conseillé d'enlever les témoins de serrage.
