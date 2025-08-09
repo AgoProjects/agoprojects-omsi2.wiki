@@ -1,5 +1,3 @@
-# Mercedes-Benz Intouro €6 M/L
-
 Sur ce document, vous trouverez toutes les informations nécessaires pour le bon fonctionnement du mod.
 
 ## Table des matières
