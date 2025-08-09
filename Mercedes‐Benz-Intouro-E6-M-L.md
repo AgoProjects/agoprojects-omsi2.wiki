@@ -33,8 +33,8 @@ Voici deux modifications pour les Intouro du DLC. Ces modifications incluent une
 
 # 2. Installation
 Tout d'abord, les Intouro ont besoin des mods suivants :
-- LOGOS: https://reboot.omsi-webdisk.de/file/9426-offizieller-logo-mod-fuer-das-o560-dlc/
-- ZF: https://www.mediafire.com/file/l084mm9y49aiqpd/Mod_ZF_Addon_ABCoach_O560.zip/file
+- Logos : https://reboot.omsi-webdisk.de/file/9426-offizieller-logo-mod-fuer-das-o560-dlc/
+- ZF : https://www.mediafire.com/file/l084mm9y49aiqpd/Mod_ZF_Addon_ABCoach_O560.zip/file
 
 Par la suite, décompresser l'archive dans votre dossier "OMSI 2".
 
