@@ -21,13 +21,13 @@ Sur ce document, vous trouverez toutes les informations nécessaires pour le bon
 - [5. Changelog](#5-changelog)
 
 # 1. Introduction
-Dans ce mod, vous pouvez conduire la version BHNS et la version BHNS NGT du Mercedes-Benz Citaro C2G €6 du DLC Saint-Servan avec plusieurs nouveaux éléments à bord du véhicule, dont une augmentation de la capacité à bord et la montée par "toutes les portes". 
+Dans ce mod, vous pouvez conduire la version BHNS et la version BHNS NGT du Mercedes-Benz Citaro C2G €6 du DLC Saint-Servan avec plusieurs nouveaux éléments à bord du véhicule, dont une augmentation de la capacité à bord et la montée par "toutes les portes". Par ailleurs, ce mod inclut les repaints Eveole et CTS.
 
 À cause de notre limitation à modifier les scripts du véhicule, les passagers vont principalement monter par la 1re et 2e porte, il sera rare de les voir monter par les portes de derrière. De plus, le DEV de la porte 4 ne marche pas. Par ailleurs, lorsque les passagers montent et que le DEV est activé pour la descente des passagers, la porte se refermera même si les passagers montent.
 
 Les templates sont dans le dossier "Addons/AgoProjects - Mercedes-Benz Citaro C2G Palme dOr". De plus les repaints pour le Mercedes-Benz Citaro C2G BHNS sont à mettre dans le dossier `PDO_C2\Texture\Werbung_G_4\C2G_BHNS`.
 
-Une version IA du C2G n'est pas prévu à cause de différents bugs rencontrés.
+Les versions IA des C2G BHNS ne sont pas prévus à cause de différents bugs rencontrés.
 
 ## Les nouveautés sur le véhicule
 Ajout du boîtier du répéteur de l'arrêt demandé "RAD.V3.P.RB" de Vignal :
@@ -207,14 +207,14 @@ svr_logo_etoile_arriere
 - Modèles 3D : DLC Saint-Servan, Showtc
 - Scripts (Passagers, portes) : Klarky, TheFmrr
 - Textures : DLC Saint-Servan, Showtc, LTC91
-- Repaints : Klarky
-- Bêta test : Groupe Ago'Projects
+- Repaints : Klarky, Showtc, iiixdiii_ryan, Creametis
+- Bêtas testeurs : Groupe Ago'Projects
 
 Merci à QB, Jihem et Nerosy pour les autorisations et différentes aides.
 
 # 5. Changelog
 
-13/10/2025 - 1.0 :
+23/08/2025 - 1.0 :
 ```diff
 + Sortie initiale
 ```
