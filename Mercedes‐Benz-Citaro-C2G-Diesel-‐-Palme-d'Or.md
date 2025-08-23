@@ -16,6 +16,7 @@ Sur ce document, vous trouverez toutes les informations nécessaires pour le bon
     - [Témoins de serrage](#témoins-de-serrage)
     - [Enjoliveurs](#enjoliveurs)
     - [Logos](#logos)
+    - [Plaque d'immatriculation](#plaque-dimmatriculation)
 - [4. Crédits](#4-crédits)
 - [5. Changelog](#5-changelog)
 
@@ -186,6 +187,17 @@ svr_logo_etoile_arriere
 | :--------: | :--------: |
 | <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/image%2028.png?raw=true">     | <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/image%2029.png?raw=true">     |
 
+### Plaque d'immatriculation
+```
+[setvar]
+vis_plaque_immatriculation
+0
+```
+
+| 0 - Par défaut | 1 - Activé |
+| :--------: | :--------: |
+| <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/ULRcmOncFI.png?raw=true">     | <img width="70%" height="50%" src="https://github.com/AgoProjects/agoprojects-omsi2/blob/main/images/C2GPDO/nyPpd9GBcn.png?raw=true">     |
+
 # 4. Crédits
 - Modèles 3D : DLC Saint-Servan, Showtc
 - Scripts (Passagers, portes) : Klarky, TheFmrr
@@ -197,6 +209,14 @@ Merci à QB, Jihem et Nerosy pour les autorisations et différentes aides.
 Merci @zenon_zz, et @deleteduser39530a65 d'avoir remonté des bugs.
 
 # 5. Changelog
+
+16/11/2024 - 1.02 : 
+```diff
++ Ajout d'un setvar
++ Modification des textures
+
+À noter : En raison de nos processus de développement, les numéros de version du Mercedes-Benz Citaro C2G Diesel €6 et Mercedes-Benz Citaro C2G BHNS/BHNS NGT sont identiques. Attendez-vous à des mises à jour quasi simultanées à l'avenir.
+```
 
 16/11/2024 - 1.01 : 
 ```diff
