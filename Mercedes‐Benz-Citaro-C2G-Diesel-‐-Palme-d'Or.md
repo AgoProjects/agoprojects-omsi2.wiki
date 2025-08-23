@@ -210,7 +210,7 @@ Merci @zenon_zz, et @deleteduser39530a65 d'avoir remonté des bugs.
 
 # 5. Changelog
 
-16/11/2024 - 1.02 : 
+23/08/2025 - 1.02 : 
 ```diff
 + Ajout d'un setvar
 + Modification des textures
